@@ -1,0 +1,5 @@
+{
+  "name": "Daviplus Air Control Hub",
+  "description": "A high-end remote control interface for Daviplus ventilation systems, featuring real-time monitoring of fans, filters, and temperature for Duero and Daviplus locations.",
+  "requestFramePermissions": []
+}
